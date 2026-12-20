@@ -5,6 +5,55 @@
         </a>
     </p>
 
+```mermaid
+timeline
+    title Evolution of strace (1991–2026)
+
+    1991 : Initial development
+         : Paul Kranenburg
+         : System-call tracing for SunOS
+
+    1992 : First public release
+         : Linux port by Branko Lankester
+
+    1994 : strace 3.0
+         : Support for additional Unix systems
+         : SVR4 and Solaris
+
+    1996 : New maintenance period
+         : Wichert Akkerman
+         : Architecture support expansion
+
+    2002 : Roland McGrath maintenance
+         : Additional Linux architectures
+         : Improved syscall decoding
+
+    2009 : Dmitry Levin maintenance
+         : Modernization and development
+         : Expanded architecture support
+
+    2012 : strace 4.7
+         : Non-Linux code removed
+         : Linux-focused development
+
+    2019 : strace 5.x
+         : Linux-aligned versioning
+         : Enhanced syscall decoding
+         : seccomp-BPF tracing optimization
+
+    2020 : strace 5.x improvements
+         : Better syscall summaries
+         : Modern Linux API support
+
+    2022 : strace 6.0
+         : New major version series
+
+    2026 : strace 7.3
+         : Expanded syscall decoding
+         : Namespace tracing improvements
+         : Modern kernel interface support
+```
+
 # Awesome [Strace](https://man7.org/linux/man-pages/man1/strace.1.html) [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 </div>
 
